@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.pyd
+
+.pytest_cache/
+.coverage
+# Virtual environments
+.venv
+
+
+.env
+.env.*
+
+
+docs/explained/*
+!docs/explained/code-till-f13.md
+!docs/explained/nexora_product_docs-v2.md
+
+# Logs
+*.log
+
+# OS/IDE
+# .vscode/
+.DS_Store
+.vscode
+test.db
